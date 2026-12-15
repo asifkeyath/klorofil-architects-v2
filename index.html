@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Klorofil Architects</title>
+<meta name="claude:search" content="Website for an architecture studio: a full-screen photo slider, a portrait grid of projects with project pages, services, a before and after renovation view, team, counters and a WhatsApp enquiry form. Minimal black and white design with bold headings.">
+<meta name="description" content="Klorofil Architects. Architecture rooted in place, designed around life. Homes, interiors, sports arenas and resorts.">
+<style>
+@font-face{font-family:Jost;src:url(jost.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#000;--paper:#fff;--grey:#6e6e6e;--line:#e3e3e3;--panel:#f4f4f2;--green:#0b6329;--pad:clamp(20px,5vw,80px);--max:1360px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.7 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body.locked{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+h1,h2,h3,.h1{font-weight:600;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(40px,5.4vw,72px)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(88px,11vw,150px) 0}
+.sub{color:var(--grey);font-size:18px;margin-top:10px}
+.slash{display:inline-block;font-weight:500;padding:4px 0;border-bottom:1.5px solid transparent;transition:border-color .2s}
+.slash:hover{border-color:currentColor}
+svg.sym{position:absolute;width:0;height:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg class="sym" aria-hidden="true"><symbol id="mark" viewBox="0 0 1604 1570"><path fill-rule="evenodd" d="M1602 1361L1591 1316L1578 1284L1553 1249L1527 1227L1506 1215L1455 1199L1411 1194L1352 1196L1299 1205L1254 1216L1177 1240L1125 1260L912 1355L833 1396L806 1416L789 1434L779 1450L773 1468L773 1483L777 1497L784 1509L808 1529L829 1538L867 1549L922 1558L945 1558L970 1563L1007 1563L1054 1568L1258 1569L1272 1566L1350 1563L1377 1558L1396 1558L1409 1554L1462 1546L1492 1537L1529 1521L1553 1505L1575 1481L1591 1451L1602 1412ZM1352 816L1342 806L1294 777L1284 775L1265 766L1225 756L1162 755L1140 760L1107 772L1077 789L1044 819L1021 853L1019 862L1012 873L1001 911L1000 930L996 947L1001 979L1008 997L1016 1010L1030 1025L1058 1046L1090 1057L1120 1058L1139 1054L1174 1039L1182 1038L1220 1023L1232 1021L1246 1014L1268 1009L1321 985L1351 959L1369 932L1372 917L1379 901L1380 879L1375 852L1369 838ZM1300 865L1305 881L1306 900L1300 921L1290 937L1276 951L1254 963L1155 998L1127 999L1111 994L1098 986L1083 971L1076 960L1071 942L1071 922L1079 887L1099 853L1113 839L1139 823L1175 813L1213 814L1254 827L1282 844ZM1435 809L1398 771L1349 740L1322 728L1282 715L1209 702L1140 699L1124 703L1111 703L1080 711L1060 719L1029 739L1000 770L985 793L959 849L940 908L928 964L928 1001L936 1033L949 1058L959 1071L986 1095L1013 1110L1048 1120L1075 1122L1102 1118L1133 1109L1215 1074L1352 1029L1397 1004L1417 985L1435 962L1451 928L1456 908L1458 876L1447 830ZM1377 816L1387 831L1397 860L1399 888L1392 923L1388 928L1384 941L1367 966L1339 990L1315 1003L1287 1015L1200 1043L1153 1062L1126 1068L1102 1069L1070 1063L1038 1047L1008 1018L996 998L987 967L987 921L999 874L1009 850L1025 824L1049 795L1080 771L1106 758L1138 747L1176 740L1236 743L1290 758L1319 771L1358 796ZM1481 784L1439 752L1387 726L1296 693L1290 693L1260 682L1193 663L1140 652L1085 649L1063 652L1029 664L999 685L976 711L952 754L924 826L892 931L877 995L876 1045L888 1088L904 1112L925 1134L959 1154L981 1162L1026 1170L1059 1169L1100 1162L1148 1146L1275 1086L1366 1049L1413 1022L1448 996L1482 958L1499 926L1507 902L1511 877L1509 842L1499 810ZM1441 797L1453 814L1468 850L1471 886L1464 926L1452 956L1428 991L1398 1018L1360 1039L1213 1088L1141 1119L1100 1132L1084 1134L1057 1134L1025 1127L988 1110L966 1095L950 1079L939 1065L925 1039L919 1021L915 996L916 962L926 909L944 854L968 799L1000 751L1026 726L1059 706L1094 694L1147 686L1222 691L1279 702L1321 715L1365 735L1401 758ZM1571 779L1553 759L1515 726L1440 679L1411 666L1389 652L1381 651L1369 643L1364 643L1326 624L1316 622L1275 604L1266 603L1244 592L1237 592L1205 579L1134 558L1124 553L1095 546L1085 546L1079 543L1039 540L997 543L951 558L923 576L896 603L876 632L875 639L852 681L852 686L837 721L809 820L809 830L803 851L803 861L792 917L785 1009L789 1076L797 1113L809 1143L821 1164L843 1190L869 1210L893 1224L937 1238L963 1242L1007 1244L1065 1238L1137 1222L1154 1214L1175 1210L1193 1202L1213 1197L1221 1191L1231 1189L1280 1169L1289 1163L1333 1145L1431 1094L1479 1062L1530 1020L1562 985L1570 973L1594 925L1600 903L1603 876L1603 850L1598 828L1586 801ZM1497 786L1508 802L1522 836L1524 868L1521 894L1509 932L1488 969L1458 1002L1438 1019L1381 1055L1374 1056L1346 1071L1331 1075L1321 1081L1287 1093L1278 1099L1271 1100L1146 1159L1130 1163L1116 1170L1063 1181L1051 1179L1035 1182L1028 1179L1008 1179L968 1169L950 1160L943 1159L929 1151L896 1120L875 1088L868 1068L863 1037L865 997L884 916L895 887L923 794L936 761L943 751L944 744L967 704L978 694L990 678L1026 653L1049 643L1079 637L1087 639L1120 638L1171 646L1230 661L1358 702L1365 707L1374 708L1385 715L1395 717L1408 725L1416 726L1468 758ZM860 78L840 114L828 159L823 205L823 243L826 269L841 328L858 364L878 392L914 426L958 454L1075 505L1209 550L1219 551L1232 557L1288 570L1300 575L1308 575L1320 580L1337 582L1345 586L1359 586L1369 590L1408 595L1438 595L1472 590L1478 586L1485 586L1506 573L1529 551L1546 524L1558 497L1577 433L1591 363L1599 295L1599 267L1602 255L1602 216L1591 143L1574 104L1564 91L1543 71L1500 47L1460 35L1398 21L1376 20L1322 11L1246 7L1232 4L1099 3L1064 4L1052 7L1003 11L976 15L932 27L892 47L881 55ZM407 1L314 0L216 8L143 24L114 35L76 59L57 78L44 96L33 118L25 141L16 181L6 260L2 328L3 356L1 363L0 504L8 755L12 788L20 940L32 1078L49 1230L68 1349L80 1398L96 1441L116 1479L128 1496L143 1511L167 1529L202 1546L244 1558L294 1565L339 1566L390 1561L425 1552L466 1534L489 1518L514 1493L540 1457L559 1421L587 1351L634 1197L702 950L736 809L746 782L756 715L779 595L790 517L795 453L796 395L786 290L778 256L751 175L731 138L710 109L684 83L644 55L603 36L561 23L515 13Z"/></symbol><symbol id="word" viewBox="0 0 1604 1990"><path fill-rule="evenodd" d="M725 1960L723 1960L724 1986L726 1984ZM1589 1958L1585 1961L1584 1967L1597 1980L1594 1984L1585 1984L1585 1986L1592 1989L1599 1984L1600 1978L1588 1969L1588 1962L1597 1961L1594 1958ZM1241 1959L1233 1967L1233 1980L1246 1989L1252 1989L1260 1985L1261 1982L1245 1985L1235 1978L1235 1968L1241 1962L1251 1960L1262 1964L1258 1959ZM1053 1959L1045 1971L1048 1981L1059 1989L1072 1986L1074 1983L1057 1985L1048 1978L1051 1974L1074 1974L1077 1972L1071 1960L1066 1958ZM1050 1968L1057 1961L1068 1962L1073 1968L1070 1971L1053 1971ZM362 1959L353 1970L356 1982L368 1989L380 1986L382 1981L374 1985L362 1983L356 1977L355 1970L365 1961L373 1960L383 1964L382 1961L374 1958ZM201 1958L189 1960L188 1983L190 1987L192 1968ZM4 1964L1 1975L8 1986L20 1989L24 1986L34 1985L34 1960L13 1958ZM9 1963L22 1961L28 1965L32 1974L26 1983L14 1985L6 1979L3 1972ZM1422 1953L1418 1960L1423 1964L1429 1958ZM885 1946L881 1960L885 1966L884 1984L886 1986L887 1964L892 1958L888 1955ZM541 1946L540 1985L542 1986L542 1972L546 1963L555 1960L564 1967L564 1985L566 1986L567 1971L565 1963L559 1958L544 1961ZM669 1731L668 1754L671 1790L669 1923L674 1926L708 1925L711 1921L710 1862L713 1859L745 1859L752 1865L773 1915L780 1925L819 1925L821 1919L790 1853L790 1849L811 1827L818 1805L818 1780L814 1765L807 1753L799 1744L787 1736L761 1728L682 1728ZM713 1762L750 1762L769 1770L775 1778L778 1792L778 1802L774 1814L764 1823L754 1826L711 1825L708 1821L709 1768ZM157 1731L148 1728L130 1728L120 1734L104 1778L96 1792L80 1806L65 1810L51 1810L47 1805L49 1733L44 1729L12 1729L8 1732L9 1860L7 1920L10 1925L43 1926L48 1923L50 1919L48 1847L56 1842L70 1842L78 1848L101 1894L123 1925L157 1926L162 1923L163 1912L135 1875L111 1828L135 1799L147 1777L160 1736ZM1458 1727L1455 1731L1455 1854L1461 1879L1470 1895L1490 1913L1511 1922L1526 1925L1600 1925L1603 1921L1603 1891L1600 1887L1532 1886L1514 1880L1502 1869L1497 1860L1494 1845L1494 1732L1489 1727ZM1353 1727L1348 1731L1348 1922L1354 1926L1381 1926L1386 1924L1388 1919L1388 1734L1383 1727ZM1284 1728L1216 1727L1189 1731L1164 1743L1148 1759L1137 1782L1133 1804L1133 1921L1137 1925L1168 1926L1173 1921L1173 1849L1176 1846L1282 1846L1285 1843L1286 1810L1281 1806L1179 1807L1174 1803L1176 1792L1183 1781L1199 1770L1210 1767L1284 1766L1286 1763L1286 1731ZM912 1739L900 1748L889 1761L876 1794L873 1824L875 1852L881 1876L889 1892L901 1906L912 1914L928 1921L947 1925L996 1925L1015 1921L1038 1909L1054 1892L1062 1876L1067 1859L1070 1833L1066 1790L1060 1773L1050 1756L1038 1744L1025 1736L997 1728L946 1728L931 1731ZM929 1775L947 1767L996 1767L1008 1771L1020 1782L1028 1801L1030 1838L1024 1864L1012 1879L995 1886L948 1886L937 1883L923 1871L915 1852L913 1820L917 1794ZM446 1740L429 1755L421 1767L413 1788L409 1812L409 1841L412 1861L424 1891L446 1913L464 1921L482 1925L532 1925L547 1922L568 1913L590 1891L598 1875L603 1857L605 1836L603 1797L590 1762L576 1746L566 1739L533 1728L481 1728L466 1731ZM466 1774L482 1767L532 1767L545 1772L555 1781L564 1802L565 1842L560 1863L549 1878L531 1886L484 1886L471 1882L459 1871L452 1857L449 1842L449 1810L454 1790ZM219 1727L215 1732L215 1851L221 1878L230 1894L246 1910L272 1922L286 1925L357 1926L362 1924L363 1889L361 1887L292 1886L278 1882L264 1871L255 1851L255 1733L250 1727ZM131 1694L125 1704L129 1716L136 1721L155 1721L155 1698L146 1691L136 1691ZM139 1698L145 1698L150 1704L150 1708L144 1714L139 1714L134 1708L134 1704ZM122 1691L115 1693L109 1706L105 1704L100 1692L93 1691L93 1697L103 1716L97 1739L102 1738L106 1733L123 1695ZM71 1691L56 1691L54 1693L54 1718L57 1722L62 1721L63 1702L74 1695ZM80 1680L78 1683L80 1687L78 1693L78 1720L83 1722L86 1718L86 1695L84 1691L85 1682ZM41 1679L26 1701L40 1721L46 1722L47 1717L36 1701L48 1682L47 1679ZM14 1667L6 1673L8 1684L4 1687L4 1697L9 1699L7 1706L18 1718L22 1719L22 1691L17 1689L21 1673ZM1602 1361L1591 1316L1578 1284L1553 1249L1527 1227L1506 1215L1455 1199L1411 1194L1352 1196L1299 1205L1254 1216L1177 1240L1125 1260L912 1355L833 1396L806 1416L789 1434L779 1450L773 1468L773 1483L777 1497L784 1509L808 1529L829 1538L867 1549L922 1558L945 1558L970 1563L1007 1563L1054 1568L1258 1569L1272 1566L1350 1563L1377 1558L1396 1558L1409 1554L1462 1546L1492 1537L1529 1521L1553 1505L1575 1481L1591 1451L1602 1412ZM1352 816L1342 806L1294 777L1284 775L1265 766L1225 756L1162 755L1140 760L1107 772L1077 789L1044 819L1021 853L1019 862L1012 873L1001 911L1000 930L996 947L1001 979L1008 997L1016 1010L1030 1025L1058 1046L1090 1057L1120 1058L1139 1054L1174 1039L1182 1038L1220 1023L1232 1021L1246 1014L1268 1009L1321 985L1351 959L1369 932L1372 917L1379 901L1380 879L1375 852L1369 838ZM1300 865L1305 881L1306 900L1300 921L1290 937L1276 951L1254 963L1155 998L1127 999L1111 994L1098 986L1083 971L1076 960L1071 942L1071 922L1079 887L1099 853L1113 839L1139 823L1175 813L1213 814L1254 827L1282 844ZM1435 809L1398 771L1349 740L1322 728L1282 715L1209 702L1140 699L1124 703L1111 703L1080 711L1060 719L1029 739L1000 770L985 793L959 849L940 908L928 964L928 1001L936 1033L949 1058L959 1071L986 1095L1013 1110L1048 1120L1075 1122L1102 1118L1133 1109L1215 1074L1352 1029L1397 1004L1417 985L1435 962L1451 928L1456 908L1458 876L1447 830ZM1377 816L1387 831L1397 860L1399 888L1392 923L1388 928L1384 941L1367 966L1339 990L1315 1003L1287 1015L1200 1043L1153 1062L1126 1068L1102 1069L1070 1063L1038 1047L1008 1018L996 998L987 967L987 921L999 874L1009 850L1025 824L1049 795L1080 771L1106 758L1138 747L1176 740L1236 743L1290 758L1319 771L1358 796ZM1481 784L1439 752L1387 726L1296 693L1290 693L1260 682L1193 663L1140 652L1085 649L1063 652L1029 664L999 685L976 711L952 754L924 826L892 931L877 995L876 1045L888 1088L904 1112L925 1134L959 1154L981 1162L1026 1170L1059 1169L1100 1162L1148 1146L1275 1086L1366 1049L1413 1022L1448 996L1482 958L1499 926L1507 902L1511 877L1509 842L1499 810ZM1441 797L1453 814L1468 850L1471 886L1464 926L1452 956L1428 991L1398 1018L1360 1039L1213 1088L1141 1119L1100 1132L1084 1134L1057 1134L1025 1127L988 1110L966 1095L950 1079L939 1065L925 1039L919 1021L915 996L916 962L926 909L944 854L968 799L1000 751L1026 726L1059 706L1094 694L1147 686L1222 691L1279 702L1321 715L1365 735L1401 758ZM1571 779L1553 759L1515 726L1440 679L1411 666L1389 652L1381 651L1369 643L1364 643L1326 624L1316 622L1275 604L1266 603L1244 592L1237 592L1205 579L1134 558L1124 553L1095 546L1085 546L1079 543L1039 540L997 543L951 558L923 576L896 603L876 632L875 639L852 681L852 686L837 721L809 820L809 830L803 851L803 861L792 917L785 1009L789 1076L797 1113L809 1143L821 1164L843 1190L869 1210L893 1224L937 1238L963 1242L1007 1244L1065 1238L1137 1222L1154 1214L1175 1210L1193 1202L1213 1197L1221 1191L1231 1189L1280 1169L1289 1163L1333 1145L1431 1094L1479 1062L1530 1020L1562 985L1570 973L1594 925L1600 903L1603 876L1603 850L1598 828L1586 801ZM1497 786L1508 802L1522 836L1524 868L1521 894L1509 932L1488 969L1458 1002L1438 1019L1381 1055L1374 1056L1346 1071L1331 1075L1321 1081L1287 1093L1278 1099L1271 1100L1146 1159L1130 1163L1116 1170L1063 1181L1051 1179L1035 1182L1028 1179L1008 1179L968 1169L950 1160L943 1159L929 1151L896 1120L875 1088L868 1068L863 1037L865 997L884 916L895 887L923 794L936 761L943 751L944 744L967 704L978 694L990 678L1026 653L1049 643L1079 637L1087 639L1120 638L1171 646L1230 661L1358 702L1365 707L1374 708L1385 715L1395 717L1408 725L1416 726L1468 758ZM860 78L840 114L828 159L823 205L823 243L826 269L841 328L858 364L878 392L914 426L958 454L1075 505L1209 550L1219 551L1232 557L1288 570L1300 575L1308 575L1320 580L1337 582L1345 586L1359 586L1369 590L1408 595L1438 595L1472 590L1478 586L1485 586L1506 573L1529 551L1546 524L1558 497L1577 433L1591 363L1599 295L1599 267L1602 255L1602 216L1591 143L1574 104L1564 91L1543 71L1500 47L1460 35L1398 21L1376 20L1322 11L1246 7L1232 4L1099 3L1064 4L1052 7L1003 11L976 15L932 27L892 47L881 55ZM407 1L314 0L216 8L143 24L114 35L76 59L57 78L44 96L33 118L25 141L16 181L6 260L2 328L3 356L1 363L0 504L8 755L12 788L20 940L32 1078L49 1230L68 1349L80 1398L96 1441L116 1479L128 1496L143 1511L167 1529L202 1546L244 1558L294 1565L339 1566L390 1561L425 1552L466 1534L489 1518L514 1493L540 1457L559 1421L587 1351L634 1197L702 950L736 809L746 782L756 715L779 595L790 517L795 453L796 395L786 290L778 256L751 175L731 138L710 109L684 83L644 55L603 36L561 23L515 13Z"/></symbol></svg>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:30;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:84px;transition:height .3s}
+header.solid{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+header.solid .wrap{height:70px}
+.brand{display:flex;align-items:center;gap:11px;font-size:23px;font-weight:600;letter-spacing:-.01em}
+.brand svg{width:25px;height:38px;fill:currentColor}
+header.solid .brand svg{fill:var(--green)}
+nav.main{display:flex;gap:clamp(18px,2.6vw,42px);font-size:15.5px;font-weight:500}
+nav.main a{padding:6px 0;border-bottom:1.5px solid transparent}
+nav.main a:hover{border-color:currentColor}
+.menu-btn{display:none;font-weight:500;font-size:16px;padding:8px 0}
+.drawer{position:fixed;inset:0;z-index:40;background:#000;color:#fff;padding:24px var(--pad);display:flex;flex-direction:column;transform:translateY(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1);visibility:hidden}
+.drawer.open{transform:none;visibility:visible}
+.drawer .top{display:flex;justify-content:space-between;align-items:center;height:36px}
+.drawer nav{display:flex;flex-direction:column;gap:6px;margin-top:auto;margin-bottom:auto}
+.drawer nav a{font-size:clamp(40px,11vw,64px);font-weight:600;letter-spacing:-.02em;line-height:1.2}
+.drawer p{color:#9a9a9a;font-size:15px}
+@media(max-width:860px){nav.main{display:none}.menu-btn{display:block}}
+</style>
+<header id="hd"><div class="wrap">
+  <a class="brand" href="#top" aria-label="Klorofil Architects, home"><svg><use href="#mark"/></svg>klorofil</a>
+  <nav class="main"><a href="#works">Works</a><a href="#about">About</a><a href="#services">Services</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+  <button class="menu-btn" id="menuOpen" aria-expanded="false" aria-controls="drawer">Menu</button>
+</div></header>
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="top"><span class="brand"><svg><use href="#mark"/></svg>klorofil</span><button class="menu-btn" id="menuClose" style="display:block">Close</button></div>
+  <nav><a href="#works">Works</a><a href="#about">About</a><a href="#services">Services</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+  <p>Klorofil Architects</p>
+</div>
+
+<main id="top">
+<style>
+.hero{position:relative;height:100svh;min-height:560px;background:#000;color:#fff;overflow:hidden}
+.slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.2s ease,visibility 0s 1.2s}
+.slide.on{opacity:1;visibility:visible;transition:opacity 1.2s ease}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 7s ease-out}
+.slide.on img{transform:scale(1)}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.62),rgba(0,0,0,.18) 60%,rgba(0,0,0,.05)),linear-gradient(0deg,rgba(0,0,0,.45),transparent 40%)}
+.copy{position:absolute;z-index:2;left:0;right:0;bottom:clamp(110px,17vh,180px)}
+.copy .wrap>*{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.slide.on .copy .wrap>*{opacity:1;transform:none}
+.slide.on .copy .wrap>:nth-child(2){transition-delay:.15s}
+.slide.on .copy .wrap>:nth-child(3){transition-delay:.3s}
+.kicker{font-size:17px;font-weight:500;margin-bottom:14px}
+.hero h1,.hero .h1{font-size:clamp(42px,6.8vw,104px);max-width:13ch;line-height:1}
+.hero .slash{margin-top:28px;font-size:16px}
+.hero-bar{position:absolute;z-index:3;left:0;right:0;bottom:34px}
+.hero-bar .wrap{display:flex;align-items:center;gap:22px;font-size:15px;font-weight:500}
+.count{font-variant-numeric:tabular-nums;min-width:56px}
+.track{flex:1;height:1px;background:rgba(255,255,255,.3);position:relative;max-width:320px}
+.track i{position:absolute;inset:0 auto 0 0;width:0;background:#fff}
+.track i.run{width:100%;transition:width var(--t,6s) linear}
+.arrows{margin-left:auto;display:flex;gap:6px}
+.arrows button{width:46px;height:46px;border:1px solid rgba(255,255,255,.45);border-radius:50%;display:grid;place-items:center;transition:background .2s,color .2s}
+.arrows button:hover{background:#fff;color:#000}
+.arrows svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.6}
+</style>
+<div class="hero" id="hero" aria-roledescription="carousel" aria-label="Featured projects">
+  <div class="slide on" role="group" aria-roledescription="slide" aria-label="1 of 4">
+    <img src="velluvamburam-1.webp" alt="" style="object-position:40% 50%">
+    <div class="copy"><div class="wrap"><p class="kicker">Architecture</p><h1>Rooted in place, designed around life.</h1><a class="slash" href="#p-velluvamburam">/ Residence at Velluvamburam</a></div></div>
+  </div>
+  <div class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
+    <img src="kodai-1.webp" alt="" style="object-position:55% 50%" loading="lazy">
+    <div class="copy"><div class="wrap"><p class="kicker">Homes</p><p role="heading" aria-level="2" class="h1">Houses that open to the landscape.</p><a class="slash" href="#p-kodai">/ Residence at Kodai</a></div></div>
+  </div>
+  <div class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
+    <img src="arnodaya-4.webp" alt="" style="object-position:50% 50%" loading="lazy">
+    <div class="copy"><div class="wrap"><p class="kicker">Sports architecture</p><p role="heading" aria-level="2" class="h1">Arenas made for the game and the region.</p><a class="slash" href="#p-arnodaya">/ Arnodaya Sports Arena, Karur</a></div></div>
+  </div>
+  <div class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
+    <img src="sjm-1.webp" alt="" style="object-position:50% 50%" loading="lazy">
+    <div class="copy"><div class="wrap"><p class="kicker">Beyond Kerala</p><p role="heading" aria-level="2" class="h1">Designing for the tropics, as far as Malaysia.</p><a class="slash" href="#p-sjm">/ SJM Sports Arena, Malaysia</a></div></div>
+  </div>
+  <div class="hero-bar"><div class="wrap">
+    <span class="count" id="count">01 / 04</span>
+    <span class="track"><i id="bar"></i></span>
+    <span class="arrows"><button id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button id="next" aria-label="Next slide"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></span>
+  </div></div>
+</div>
+
+<style>
+.works-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px;margin-bottom:56px}
+.filters{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:16px}
+.filters button{color:var(--grey);font-weight:500;padding:4px 0;border-bottom:1.5px solid transparent}
+.filters button:hover{color:var(--ink)}
+.filters button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:56px clamp(16px,2.2vw,32px)}
+.card figure{position:relative;overflow:hidden;aspect-ratio:4/5;background:var(--panel)}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.card figure::after{content:"View project";position:absolute;left:18px;bottom:16px;background:#fff;color:#000;font-size:14px;font-weight:500;padding:7px 14px;opacity:0;transform:translateY(8px);transition:opacity .3s,transform .3s}
+.card:hover img{transform:scale(1.05)}
+.card:hover figure::after,.card:focus-visible figure::after{opacity:1;transform:none}
+.card h3{font-size:clamp(21px,1.8vw,26px);margin-top:18px;letter-spacing:-.01em}
+.card p{color:var(--grey);font-size:15.5px;margin-top:2px}
+.card[hidden]{display:none}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr;gap:44px}.card figure{aspect-ratio:4/3}}
+</style>
+<section id="works"><div class="wrap">
+  <div class="works-head">
+    <div><h2>Our Works.</h2><p class="sub">Homes, interiors, sports arenas and resorts</p></div>
+    <div class="filters" role="group" aria-label="Filter projects"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+.about{background:var(--panel)}
+.about .wrap{display:grid;grid-template-columns:6fr 5fr;gap:clamp(40px,7vw,120px);align-items:start}
+.about h2{font-size:clamp(34px,4.3vw,60px);line-height:1.1}
+.about p{color:#3c3c3c}
+.about p+p{margin-top:18px}
+.about .slash{margin-top:30px}
+@media(max-width:860px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about" id="about"><div class="wrap">
+  <h2>A building should do more than stand today. It should age, adapt and become part of life.</h2>
+  <div>
+    <p>Klorofil is an architecture studio. We bring together architecture, engineering and creative collaboration to make spaces that respond to their surroundings rather than simply occupy them.</p>
+    <p>Our approach is quiet and contextual. It balances built form with nature, function with experience, and contemporary ideas with a sense of belonging.</p>
+    <a class="slash" href="#contact">/ Start a project</a>
+  </div>
+</div></section>
+
+<style>
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(32px,4vw,64px);margin-top:64px}
+.service svg{width:48px;height:48px;fill:none;stroke:var(--ink);stroke-width:1.4;stroke-linejoin:round;stroke-linecap:round}
+.service h3{font-size:clamp(23px,2vw,28px);margin:26px 0 12px}
+.service p{color:var(--grey)}
+@media(max-width:860px){.services-grid{grid-template-columns:1fr;gap:48px}}
+</style>
+<section id="services"><div class="wrap">
+  <h2>What We Do.</h2><p class="sub">From the first site visit to the finished space</p>
+  <div class="services-grid">
+    <div class="service"><svg viewBox="0 0 48 48"><path d="M5 22 24 7l19 15M10 18v24h28V18M20 42V30h8v12"/></svg><h3>Architectural Design</h3><p>Homes, villas and renovations planned for daylight, cross ventilation and the way a family actually lives.</p></div>
+    <div class="service"><svg viewBox="0 0 48 48"><path d="M8 26h32v10H8zM11 26v-8a4 4 0 0 1 4-4h18a4 4 0 0 1 4 4v8M12 36v5M36 36v5"/></svg><h3>Interior Design</h3><p>Warm woods, restrained material palettes and carefully planned lighting, detailed room by room.</p></div>
+    <div class="service"><svg viewBox="0 0 48 48"><path d="M4 30c6-12 34-12 40 0M4 30v10h40V30M12 40v-6h24v6M24 12v8M18 14l12 0"/></svg><h3>Sports and Hospitality</h3><p>Sports arenas, turfs and resorts shaped by their landscape, their climate and the people who use them.</p></div>
+  </div>
+</div></section>
+
+<style>
+.places{padding-top:0}
+.places .wrap{border-top:1px solid var(--line);padding-top:clamp(64px,8vw,110px);display:grid;grid-template-columns:4fr 7fr;gap:40px}
+.places ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 34px;font-size:clamp(24px,2.6vw,36px);font-weight:500;letter-spacing:-.01em}
+.places li{color:#2a2a2a}
+@media(max-width:860px){.places .wrap{grid-template-columns:1fr}}
+</style>
+<section class="places"><div class="wrap">
+  <div><h2>Where We Build.</h2><p class="sub">Projects across Kerala, Tamil Nadu and Malaysia</p></div>
+  <ul><li>/ Manjeri</li><li>/ Malappuram</li><li>/ Velluvamburam</li><li>/ Kakkadampoyil</li><li>/ Kodai</li><li>/ Karur</li><li>/ Malaysia</li></ul>
+</div></section>
+
+<style>
+.renew{background:#000;color:#fff}
+.renew .wrap{display:grid;grid-template-columns:4fr 7fr;gap:clamp(36px,5vw,80px);align-items:center}
+.renew p{color:#b5b5b5;margin:20px 0 30px;max-width:42ch}
+.toggle{display:inline-flex;border:1px solid #555}
+.toggle button{padding:11px 20px;font-weight:500;font-size:15px;color:#b5b5b5}
+.toggle button[aria-pressed=true]{background:#fff;color:#000}
+.swap{position:relative;aspect-ratio:4/3;overflow:hidden}
+.swap img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:clip-path .9s cubic-bezier(.7,0,.2,1)}
+.swap img.top{clip-path:inset(0)}
+.swap.before img.top{clip-path:inset(0 0 0 100%)}
+.swap figcaption{position:absolute;left:16px;bottom:16px;background:#fff;color:#000;padding:6px 13px;font-size:14px;font-weight:500}
+.renew .slash{display:block;margin-top:26px;width:max-content}
+@media(max-width:860px){.renew .wrap{grid-template-columns:1fr}}
+</style>
+<section class="renew"><div class="wrap">
+  <div>
+    <h2>Old House, New Life.</h2>
+    <p>At Sreeragam in Manjeri we kept the wooden detailing and sloping roofs, then added contemporary materials and more usable space.</p>
+    <div class="toggle" role="group" aria-label="Compare Sreeragam"><button data-v="before" aria-pressed="false">As it was</button><button data-v="after" aria-pressed="true">As designed</button></div>
+    <a class="slash" href="#p-sreeragam">/ View Sreeragam</a>
+  </div>
+  <figure class="swap" id="swap">
+    <img src="sreeragam-before.webp" alt="The existing Sreeragam house with a tiled roof, before renovation" loading="lazy">
+    <img class="top" src="sreeragam-1.webp" alt="3D view of the renovated Sreeragam house" loading="lazy">
+    <figcaption id="cap">Design view</figcaption>
+  </figure>
+</div></section>
+
+<style>
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-top:60px}
+.member{border-top:1px solid var(--ink);padding-top:22px}
+.member h3{font-size:clamp(26px,2.6vw,36px)}
+.member p{color:var(--grey);margin-top:4px}
+@media(max-width:860px){.team-grid{grid-template-columns:1fr}}
+</style>
+<section id="team"><div class="wrap">
+  <h2>The Team.</h2><p class="sub">Architects and engineers working as one studio</p>
+  <div class="team-grid">
+    <div class="member"><h3>Ar. Jasin M.</h3><p>Architect</p></div>
+    <div class="member"><h3>Er. Abhishek T.</h3><p>Engineer</p></div>
+    <div class="member"><h3>Er. Ajayan P.K.</h3><p>Engineer</p></div>
+  </div>
+</div></section>
+
+<style>
+.stats{background:var(--panel);padding:clamp(64px,8vw,110px) 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.stat b{display:block;font-size:clamp(54px,6.5vw,96px);font-weight:500;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:10px;color:var(--grey)}
+@media(max-width:860px){.stats .wrap{grid-template-columns:repeat(2,1fr);gap:48px 24px}}
+</style>
+<div class="stats" id="stats"><div class="wrap">
+  <div class="stat"><b data-n="11">11</b><span>Projects in our portfolio</span></div>
+  <div class="stat"><b data-n="7">7</b><span>Towns and regions</span></div>
+  <div class="stat"><b data-n="2">2</b><span>Countries</span></div>
+  <div class="stat"><b data-n="4">4</b><span>Kinds of building we design</span></div>
+</div></div>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,7vw,120px)}
+.contact .lead{color:var(--grey);margin-top:22px;max-width:40ch}
+.direct{list-style:none;margin-top:34px;font-size:19px;font-weight:500}
+.direct li+li{margin-top:6px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:28px 22px}
+label{display:block;font-size:14px;font-weight:500;color:var(--grey)}
+input,select,textarea{display:block;width:100%;margin-top:4px;background:transparent;border:0;border-bottom:1px solid #bdbdbd;border-radius:0;padding:10px 0;font-size:17px;color:var(--ink)}
+textarea{resize:vertical;min-height:96px}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ink)}
+.wide{grid-column:1/-1}
+.send{background:#000;color:#fff;padding:16px 30px;font-weight:500;font-size:16px;transition:background .2s}
+.send:hover{background:var(--green)}
+#note{margin-top:14px;font-size:15.5px}
+#note a{font-weight:600;text-decoration:underline}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:560px){form{grid-template-columns:1fr}}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Interested in working with us?</h2>
+    <p class="lead">Tell us where your site is, roughly how big it is and what you hope happens there. That is all we need to begin.</p>
+    <ul class="direct" id="direct"></ul>
+  </div>
+  <form id="form">
+    <label>Your name<input name="name" autocomplete="name" required></label>
+    <label>Project type<select name="type"><option>Home or villa</option><option>Interiors</option><option>Renovation</option><option>Sports arena or turf</option><option>Resort or commercial</option></select></label>
+    <label>Site location<input name="place" placeholder="Town or district"></label>
+    <label>Approximate area<input name="area" placeholder="e.g. 2,500 sq ft"></label>
+    <label class="wide">About the project<textarea name="msg"></textarea></label>
+    <div class="wide"><button class="send" type="submit">Prepare WhatsApp message</button><p id="note" role="status"></p></div>
+  </form>
+</div></section>
+</main>
+
+<style>
+footer{background:#000;color:#fff;padding:clamp(72px,9vw,120px) 0 32px}
+.foot-grid{display:grid;grid-template-columns:5fr 3fr 4fr;gap:clamp(36px,5vw,80px)}
+.foot-grid .brand{font-size:28px}
+.foot-grid p{color:#a3a3a3;margin-top:20px;max-width:34ch}
+.foot-grid h4{font-size:16px;font-weight:600;margin-bottom:16px}
+.foot-nav{list-style:none;color:#cfcfcf}
+.foot-nav li{margin-bottom:6px}
+.foot-nav a:hover{color:#fff}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.thumbs img{aspect-ratio:1;object-fit:cover;width:100%;opacity:.85;transition:opacity .2s}
+.thumbs a:hover img{opacity:1}
+.legal{border-top:1px solid #2b2b2b;margin-top:clamp(56px,7vw,96px);padding-top:26px;color:#8a8a8a;font-size:14.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr}}
+</style>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div><span class="brand"><svg><use href="#mark"/></svg>klorofil</span><p>Architecture rooted in place, designed around life. Homes, interiors, sports arenas and resorts.</p></div>
+    <div><h4>Explore</h4><ul class="foot-nav"><li><a href="#works">Works</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#team">Team</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Recent projects</h4><div class="thumbs"><a href="#p-ishtana" aria-label="Ishtana"><img src="ishtana-3.webp" alt="" loading="lazy"></a><a href="#p-sameer" aria-label="Sameer Residence"><img src="sameer-2.webp" alt="" loading="lazy"></a><a href="#p-fazil" aria-label="Fazil Residence"><img src="fazil-2.webp" alt="" loading="lazy"></a><a href="#p-box" aria-label="Box House"><img src="box-1.webp" alt="" loading="lazy"></a><a href="#p-tulli" aria-label="Tulli Resort"><img src="tulli-2.webp" alt="" loading="lazy"></a><a href="#p-sjm" aria-label="SJM Sports Arena"><img src="sjm-3.webp" alt="" loading="lazy"></a></div></div>
+  </div>
+  <div class="legal"><span>© 2026 Klorofil Architects</span><a href="#top">/ Back to top</a></div>
+</div></footer>
+
+<style>
+dialog{width:100%;max-width:100%;height:100%;max-height:100%;border:0;background:#fff;color:var(--ink);overflow-y:auto}
+dialog::backdrop{background:#000}
+.d-bar{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--line)}
+.d-bar .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.d-bar .brand svg{fill:var(--green)}
+.d-bar button{font-weight:500;padding:8px 0;border-bottom:1.5px solid var(--ink)}
+.d-head{display:grid;grid-template-columns:7fr 4fr;gap:clamp(32px,6vw,100px);padding-top:56px;padding-bottom:56px;align-items:end}
+.d-head .type{color:var(--grey);font-weight:500;margin-bottom:10px}
+.d-head p.text{margin-top:22px;max-width:62ch;color:#333}
+dl{font-size:15.5px}
+dl div{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding:12px 0}
+dt{color:var(--grey)}dd{font-weight:500;text-align:right}
+.gallery{columns:2;column-gap:20px}
+.gallery figure{break-inside:avoid;margin-bottom:20px}
+.gallery img{width:100%;height:auto}
+.gallery figure.plan{column-span:all}
+.gallery.one{columns:1}
+.next{display:block;margin-top:56px;padding:44px 0 72px;border-top:1px solid var(--line)}
+.next small{display:block;color:var(--grey);font-size:15.5px;margin-bottom:8px}
+.next span{font-size:clamp(32px,4.5vw,60px);font-weight:600;letter-spacing:-.02em;line-height:1.1}
+@media(max-width:860px){.d-head{grid-template-columns:1fr}}
+@media(max-width:560px){.gallery{columns:1}}
+</style>
+<dialog id="dlg" aria-labelledby="d-title"></dialog>
+
+<script>
+/* ===== Studio contact details: fill these in ===== */
+const CONTACT={
+  whatsapp:"",   // digits with country code, e.g. 91XXXXXXXXXX
+  phone:"",
+  email:"",
+  address:"",
+  instagram:""   // handle without @
+};
+
+const DIM={"ishtana-1": [1004, 565], "ishtana-2": [869, 652], "ishtana-3": [869, 652], "ishtana-4": [1004, 565], "ishtana-5": [1004, 565], "ishtana-6": [1004, 565], "sameer-1": [768, 1024], "sameer-2": [721, 1024], "sameer-3": [672, 896], "sameer-4": [648, 1152], "sameer-5": [720, 1280], "sameer-6": [720, 1280], "sameer-7": [672, 896], "sameer-8": [768, 1024], "sameer-9": [720, 1280], "fazil-1": [896, 896], "fazil-2": [896, 896], "fazil-3": [896, 896], "fazil-4": [512, 512], "fazil-5": [512, 512], "sjm-1": [1280, 842], "sjm-2": [896, 595], "sjm-3": [1280, 846], "sjm-4": [768, 506], "sjm-5": [768, 504], "arnodaya-1": [1152, 648], "arnodaya-2": [1536, 864], "arnodaya-3": [1536, 864], "arnodaya-4": [1800, 1012], "box-1": [1152, 648], "box-2": [1152, 648], "box-3": [1152, 648], "sreeragam-1": [896, 634], "sreeragam-2": [1489, 1053], "sreeragam-before": [896, 672], "sreeragam-works": [480, 640], "kodai-1": [1672, 941], "velluvamburam-1": [1800, 1013], "tulli-1": [1053, 744], "tulli-2": [1053, 744], "tulli-3": [1053, 744], "tulli-plan": [1800, 1273], "aframe-1": [1280, 906], "aframe-2": [1086, 700]};
+const set=(p,n)=>Array.from({length:n},(_,i)=>p+"-"+(i+1));
+/* id, name, type, place, text, facts, images, cover position */
+const P=[
+["ishtana","Ishtana","Homes","Chengara, Manjeri","A home woven around life’s gentle moments, where simple spaces create lasting memories. Warm neutral tones, natural wood, soft lighting and clean, minimal details carry through the interiors. A wide window fills the dining space with light, and a wooden stair with a dark metal railing adds character.",{Location:"Chengara, Manjeri, Kerala",Area:"2,750 sq ft",Completed:"2025",Shown:"Photographs"},["ishtana-2","ishtana-1","ishtana-3","ishtana-4","ishtana-5","ishtana-6"],"45% 50%"],
+["box","Box House","Homes","Malappuram","A contemporary house of clean lines, box-like volumes and open-plan spaces. Courtyards and large glass openings bring in daylight and natural ventilation. Concrete, wood, flat roofs and cantilevers give it a calm, modern character.",{Location:"Malappuram, Kerala",Area:"4,000 sq ft",Shown:"Design views"},["box-3","box-1","box-2"],"40% 50%"],
+["sjm","SJM Sports Arena","Sports","Malaysia","Contemporary sports architecture with a strong connection to its tropical surroundings.",{Location:"Malaysia",Shown:"Design views"},set("sjm",5),"50% 50%"],
+["sameer","Sameer Residence","Interiors","Interiors","A simple, warm and contemporary approach centred on comfort and everyday living. Natural light, clean lines and warm wood keep the rooms open and calm, while furniture, texture and planned lighting give each space its own character.",{Work:"Interiors",Shown:"Photographs"},set("sameer",9),"50% 50%"],
+["tulli","Tulli Resort","Hospitality","Kakkadampoyil","Traditional and modern architecture in a quiet landscape. Sloping roofs, wooden accents and vernacular details sit beside contemporary comforts, with open spaces and natural ventilation inspired by regional heritage.",{Location:"Kakkadampoyil, Kerala",Includes:"Master plan and buildings",Shown:"Design views and site plan"},["tulli-1","tulli-2","tulli-3","tulli-plan"],"50% 50%"],
+["velluvamburam","Residence at Velluvamburam","Homes","Velluvamburam","Sloping tiled roofs, a timber balcony and a garden forecourt set this house comfortably into its green surroundings.",{Location:"Velluvamburam",Shown:"Design view"},["velluvamburam-1"],"30% 50%"],
+["arnodaya","Arnodaya Sports Arena","Sports","Karur","Traditional and modern architecture together: sloping roofs, wooden accents and contemporary amenities make a facility that is practical and rooted in its culture.",{Location:"Karur, Tamil Nadu",Shown:"Design views"},set("arnodaya",4),"50% 50%"],
+["fazil","Fazil Residence","Interiors","Malappuram","Bedrooms and living spaces composed in warm wood, soft neutrals and daylight.",{Location:"Malappuram, Kerala",Area:"2,860 sq ft",Client:"Fazil",Shown:"Design views"},set("fazil",5),"50% 50%"],
+["sreeragam","Sreeragam","Homes","Manjeri, renovation","A renovated residence that joins traditional charm with modern function. Wooden detailing and sloping roofs stay, with contemporary materials and spatial improvements around them.",{Location:"Manjeri, Kerala",Work:"Renovation",Shown:"Design views and site photographs"},["sreeragam-2","sreeragam-1","sreeragam-before","sreeragam-works"],"50% 50%"],
+["kodai","Residence at Kodai","Homes","Kodai","A two-level residence with deep openings and planted edges, seen here among palms and mist.",{Location:"Kodai",Shown:"Design view"},["kodai-1"],"55% 50%"],
+["a-frame","A-Frame Interior","Interiors","Interiors","Warm wooden elements, simple forms and natural textures make a cosy, peaceful interior. The exposed timber structure gives the space its character, and large openings connect it with the landscape.",{Work:"Interiors",Shown:"Design views"},set("aframe",2),"50% 50%"]
+].map(([id,name,type,place,text,facts,imgs,pos])=>({id,name,type,place,text,facts,imgs,pos}));
+
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const img=(n,alt,extra="")=>`<img src="${n}.webp" width="${DIM[n][0]}" height="${DIM[n][1]}" alt="${alt}" ${extra}>`;
+
+/* works grid + filters */
+$("#grid").innerHTML=P.map(p=>`<a class="card" href="#p-${p.id}" data-type="${p.type}"><figure>${img(p.imgs[0],p.name,`loading="lazy" style="object-position:${p.pos}"`)}</figure><h3>${p.name}</h3><p>${p.place}</p></a>`).join("");
+const F=$(".filters");
+F.innerHTML=["All","Homes","Interiors","Sports","Hospitality"].map((t,i)=>`<button aria-pressed="${!i}">${t}</button>`).join("");
+F.onclick=e=>{const b=e.target.closest("button");if(!b)return;const t=b.textContent;
+  F.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  $$(".card").forEach(c=>c.hidden=t!=="All"&&c.dataset.type!==t);};
+
+/* hero slider */
+const slides=[...$$(".slide")],N=slides.length,DUR=6500,reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+let cur=0,timer;
+function go(i){
+  slides[cur].classList.remove("on");slides[cur].setAttribute("aria-hidden","true");
+  cur=(i+N)%N;slides[cur].classList.add("on");slides[cur].removeAttribute("aria-hidden");
+  $("#count").textContent=String(cur+1).padStart(2,"0")+" / "+String(N).padStart(2,"0");
+  const bar=$("#bar");bar.classList.remove("run");void bar.offsetWidth;
+  clearTimeout(timer);
+  if(!reduce){bar.style.setProperty("--t",DUR+"ms");bar.classList.add("run");timer=setTimeout(()=>go(cur+1),DUR)}
+}
+$("#prev").onclick=()=>go(cur-1);$("#next").onclick=()=>go(cur+1);
+let sx=null;$("#hero").addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});
+$("#hero").addEventListener("touchend",e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)go(cur+(d<0?1:-1));sx=null});
+document.addEventListener("visibilitychange",()=>{if(document.hidden)clearTimeout(timer);else go(cur)});
+go(0);
+
+/* project pages */
+const dlg=$("#dlg");
+function route(){
+  const m=location.hash.match(/^#p-(.+)/),i=m?P.findIndex(p=>p.id===m[1]):-1;
+  if(i<0){if(dlg.open)dlg.close();document.body.classList.remove("locked");return}
+  const p=P[i],n=P[(i+1)%P.length];
+  dlg.innerHTML=`<div class="d-bar"><div class="wrap"><span class="brand"><svg><use href="#mark"/></svg>klorofil</span><button type="button" id="x">Close</button></div></div>
+  <div class="wrap"><div class="d-head"><div><p class="type">${p.type}</p><h2 id="d-title">${p.name}.</h2><p class="text">${p.text}</p></div><dl>${Object.entries(p.facts).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></div>
+  <div class="gallery${p.imgs.length<2?" one":""}">${p.imgs.map((s,k)=>`<figure class="${s.endsWith("plan")?"plan":""}">${img(s,p.name+", image "+(k+1),k>1?'loading="lazy"':"")}</figure>`).join("")}</div>
+  <a class="next" href="#p-${n.id}"><small>/ Next project</small><span>${n.name}</span></a></div>`;
+  if(!dlg.open)dlg.showModal();document.body.classList.add("locked");dlg.scrollTop=0;
+  $("#x").onclick=()=>{location.hash="_"};
+}
+dlg.addEventListener("cancel",e=>{e.preventDefault();location.hash="_"});
+addEventListener("hashchange",route);route();
+
+/* mobile menu */
+const drawer=$("#drawer"),openBtn=$("#menuOpen");
+function menu(open){drawer.classList.toggle("open",open);drawer.setAttribute("aria-hidden",!open);openBtn.setAttribute("aria-expanded",open);document.body.classList.toggle("locked",open);if(open)$("#menuClose").focus()}
+openBtn.onclick=()=>menu(true);$("#menuClose").onclick=()=>{menu(false);openBtn.focus()};
+drawer.querySelectorAll("nav a").forEach(a=>a.onclick=()=>menu(false));
+addEventListener("keydown",e=>{if(e.key==="Escape"&&drawer.classList.contains("open"))menu(false)});
+
+/* renovation toggle */
+$(".toggle").onclick=e=>{const b=e.target.closest("button");if(!b)return;const before=b.dataset.v==="before";
+  $("#swap").classList.toggle("before",before);$("#cap").textContent=before?"Site photograph":"Design view";
+  b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));};
+
+/* counters count up once */
+if(!reduce&&"IntersectionObserver" in window){
+  const nums=[...$$(".stat b")];nums.forEach(b=>b.textContent="0");
+  const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();
+    const t0=performance.now();(function tick(t){const k=Math.min(1,(t-t0)/1400),ease=1-Math.pow(1-k,3);
+      nums.forEach(b=>b.textContent=Math.round(b.dataset.n*ease));if(k<1)requestAnimationFrame(tick)})(t0)},{threshold:.4});
+  io.observe($("#stats"));
+}
+
+/* contact */
+const C=CONTACT;
+$("#direct").innerHTML=[C.phone&&`<li>${C.phone}</li>`,C.email&&`<li>${C.email}</li>`,C.address&&`<li style="font-weight:400;color:var(--grey)">${C.address}</li>`,C.instagram&&`<li><a class="slash" href="https://instagram.com/${C.instagram}" target="_blank" rel="noopener">/ Instagram</a></li>`].filter(Boolean).join("");
+$("#form").onsubmit=e=>{e.preventDefault();const d=e.target.elements;
+  const t=`Hello Klorofil, I am ${d.name.value}.\nProject: ${d.type.value}\nLocation: ${d.place.value||"-"}\nArea: ${d.area.value||"-"}\n${d.msg.value}`;
+  const url=`https://wa.me/${C.whatsapp}?text=${encodeURIComponent(t)}`;
+  $("#note").innerHTML=`Your message is ready. <a href="${url}" target="_blank" rel="noopener">Open WhatsApp</a> and press send.`;};
+
+/* header */
+const hd=$("#hd"),onScroll=()=>hd.classList.toggle("solid",scrollY>innerHeight*.85-84);
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
