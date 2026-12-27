@@ -260,26 +260,28 @@ nav.main a:hover{border-color:currentColor}
 </div></section>
 
 <style>
-.stats{background:#000;color:#fff;padding:clamp(56px,7vw,100px) 0;position:relative;overflow:hidden}
-.stats h2{color:#fff;font-size:clamp(34px,4.3vw,60px);line-height:1.1}
-.stats .sub{color:#9a9a9a;margin-top:12px}
-.stats .row{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #333}
-.stat{padding:clamp(28px,3.4vw,48px) clamp(16px,2vw,32px) 0;border-left:1px solid #333}
-.stat:first-child{border-left:0;padding-left:0}
-.stat b{display:flex;align-items:flex-start;font-size:clamp(64px,8.4vw,132px);font-weight:300;line-height:.95;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stats{padding:0;background:#fff}
+.stats .row{display:grid;grid-template-columns:1fr 1fr}
+.stat{padding:clamp(48px,6vw,96px) clamp(24px,5vw,96px) clamp(48px,6vw,88px);min-height:clamp(380px,40vw,620px);display:flex;flex-direction:column}
+.stat.dark{background:#000;color:#fff}
+.stat.light{background:#fff;color:#000;border-top:1px solid #000;border-bottom:1px solid #000}
+.stat .tag{font-size:16px;font-weight:500}
+.stat.dark .tag{color:#9a9a9a}
+.stat.light .tag{color:#6b6b6b}
+.stat b{display:flex;align-items:flex-start;margin-top:auto;font-size:clamp(110px,18vw,280px);font-weight:300;line-height:.8;letter-spacing:-.06em;font-variant-numeric:tabular-nums}
 .stat b em{font-style:normal}
-.stat b i{font-style:normal;font-weight:300;font-size:.46em;margin:.08em 0 0 .06em;color:#6fbf73}
-.stat span{display:block;margin-top:18px;color:#bdbdbd;font-size:clamp(15px,1.2vw,18px);max-width:15ch;line-height:1.4}
-@media(max-width:860px){.stats .row{grid-template-columns:repeat(2,1fr)}.stat{padding:32px 16px 36px;border-top:1px solid #333;border-left:0}.stat:nth-child(even){border-left:1px solid #333}.stat:nth-child(-n+2){border-top:0}.stat:first-child{padding-left:16px}.stats .row{border-top:1px solid #333}}
+.stat b i{font-style:normal;font-weight:300;font-size:.5em;margin:.02em 0 0 .04em;letter-spacing:0}
+.stat p{margin-top:clamp(28px,3vw,44px);font-size:clamp(17px,1.5vw,22px);line-height:1.4;max-width:24ch}
+.stat.dark p{color:#d4d4d4}
+.stat.light p{color:#222}
+@media(max-width:860px){.stats .row{grid-template-columns:1fr}.stat{min-height:0;padding:48px 24px}.stat b{margin-top:56px}.stat.light{border-bottom:0}}
 </style>
-<section class="stats" id="stats"><div class="wrap">
+<section class="stats" id="stats">
   <div class="row">
-    <div class="stat"><b><em data-n="16">16</em></b><span>Years of experience</span></div>
-    <div class="stat"><b><em data-n="50" data-p="1">50</em><i>+</i></b><span>Projects designed</span></div>
-    <div class="stat"><b><em data-n="3">3</em></b><span>Indian states</span></div>
-    <div class="stat"><b><em data-n="2">2</em></b><span>Countries abroad</span></div>
+    <div class="stat dark"><span class="tag">/ Experience</span><b><em data-n="16">16</em></b><p>Years of designing homes, workplaces, institutions and hospitality spaces.</p></div>
+    <div class="stat light"><span class="tag">/ Portfolio</span><b><em data-n="50">50</em><i>+</i></b><p>Projects designed across Kerala, Tamil Nadu, Karnataka, Malaysia and the UAE.</p></div>
   </div>
-</div></section>
+</section>
 
 <style>
 .contact .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,7vw,120px)}
@@ -430,7 +432,7 @@ function route(){
   dlg.innerHTML=`<div class="d-bar"><div class="wrap"><span class="brand"><svg><use href="#mark"/></svg>klorofil</span><button type="button" id="x">Close</button></div></div>
   <div class="wrap"><div class="d-head"><div><p class="type">${p.type}</p><h2 id="d-title">${p.name}.</h2><p class="text">${p.text}</p></div><dl>${Object.entries(p.facts).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl></div>
   <div class="gallery${p.imgs.length<2?" one":""}">${p.imgs.map((s,k)=>`<figure class="${s.endsWith("plan")?"plan":""}">${img(s,p.name+", image "+(k+1),k>1?'loading="lazy"':"")}</figure>`).join("")}</div>
-  <a class="next" href="#p-${n.id}"><small>/ Next project</small><span>${n.name}</span></a></div>`;
+  <a class="next" href="#p-${n.id}"><span>${n.name}</span></a></div>`;
   if(!dlg.open)dlg.showModal();document.body.classList.add("locked");dlg.scrollTop=0;
   $("#x").onclick=()=>{location.hash="_"};
 }
@@ -450,7 +452,7 @@ $(".toggle").onclick=e=>{const b=e.target.closest("button");if(!b)return;const b
   b.parentNode.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));};
 
 /* counters count up once */
-if(!reduce&&"IntersectionObserver" in window){
+if(!reduce&&"IntersectionObserver" in window&&$("#stats")){
   const nums=[...$$(".stat b em")];nums.forEach(b=>b.textContent="0");
   const io=new IntersectionObserver(es=>{if(!es.some(e=>e.isIntersecting))return;io.disconnect();
     const t0=performance.now();(function tick(t){const k=Math.min(1,(t-t0)/1400),ease=1-Math.pow(1-k,3);
